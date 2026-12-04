@@ -19,12 +19,6 @@ void divisor_count() {
     (void)count;
 }
 
-void text_length() {
-    std::string text = "cascade";
-    std::size_t n = text.size();
-    (void)n;
-}
-
 void count_zeros() {
     int n = 102030;
     int zeros = 0;
@@ -33,15 +27,14 @@ void count_zeros() {
 }
 
 extern "C" int cobalt_delta();
-extern "C" void golden_harbor();
-extern "C" void cobalt_signal();
+extern "C" void gentle_marble();
+extern "C" void radiant_summit();
 
 int main() {
     parity_count();
     divisor_count();
-    text_length();
     count_zeros();
-    golden_harbor();
-    cobalt_signal();
+    gentle_marble();
+    radiant_summit();
     return cobalt_delta();
 }
